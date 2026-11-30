@@ -30,3 +30,6 @@ The email address, phone number, physical address, final company profile, confir
 4. Vercel should detect Next.js automatically.
 
 No environment variables are needed for this front-end preview.
+
+## Update (full company site)
+The site now covers ASSL services, sectors, process, leadership, engagements, the Alpha Helicopters group, training and contact. Both forms open WhatsApp (+234 915 603 6609) with the message prefilled, so no backend is needed. Replace with a secure backend before collecting applicant data at scale.
