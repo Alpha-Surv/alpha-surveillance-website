@@ -197,7 +197,7 @@ export default function Home() {
           <a className="inline-link light-link" href={ahl.url} target="_blank" rel="noopener noreferrer">Visit alphahelicopters.ng <ArrowUpRight size={16}/></a>
         </article>
         <article className="partner-card">
-          <div className="partner-cipher-logo.webp.">CIPHER</div>
+          <div className="partner-cipher-logo.webp."</div>
           <h3>Cipher Educational Consult Limited</h3>
           <p>An Abuja-based international education consultancy and youth development organisation, working with Alpha on training and youth skills pathways.</p>
           <a className="inline-link light-link" href="https://cipherconsult.com.ng" target="_blank" rel="noopener noreferrer">Visit cipherconsult.com.ng <ArrowUpRight size={16}/></a>
