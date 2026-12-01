@@ -196,12 +196,27 @@ export default function Home() {
           <ul className="group-list">{partnerServices.map(s => <li key={s}><CheckCircle2 size={16}/>{s}</li>)}</ul>
           <a className="inline-link light-link" href={ahl.url} target="_blank" rel="noopener noreferrer">Visit alphahelicopters.ng <ArrowUpRight size={16}/></a>
         </article>
-        <article className="partner-card">
-          <div className="partner-cipher-logo.webp."</div>
-          <h3>Cipher Educational Consult Limited</h3>
-          <p>An Abuja-based international education consultancy and youth development organisation, working with Alpha on training and youth skills pathways.</p>
-          <a className="inline-link light-link" href="https://cipherconsult.com.ng" target="_blank" rel="noopener noreferrer">Visit cipherconsult.com.ng <ArrowUpRight size={16}/></a>
-        </article>
+       
+<article className="partner-card">
+  <div className="partner-logo">
+    <img
+      src="/cipher-logo.webp"
+      alt="Cipher Educational Consult Limited"
+      style={{
+        width: "100%",
+        maxWidth: "260px",
+        height: "auto",
+        objectFit: "contain"
+      }}
+    />
+  </div>
+  <h3>Cipher Educational Consult Limited</h3>
+  <p>An Abuja-based international education consultancy and youth development organisation, working with Alpha on training and youth skills pathways.</p>
+  <a className="inline-link light-link" href="https://cipherconsult.com.ng" target="_blank" rel="noopener noreferrer">
+    Visit cipherconsult.com.ng <ArrowUpRight size={16}/>
+  </a>
+</article>
+
       </div>
     </section>
 
