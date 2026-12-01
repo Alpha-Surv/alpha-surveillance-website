@@ -11,10 +11,14 @@ A responsive Next.js single-page website starter for Alpha Surveillance Services
 - Pilot application modal with the requested fields
 - VLOS, BVLOS and combined programme choices
 
-## Important before public launch
-The application form is currently a front-end preview only. It validates required fields in the browser but does not transmit or store applicant information. Connect a secure backend/database and configure privacy information before accepting real applications. Do not collect real applicant data using this demo form.
+## Where to edit
+All copy, contact details, offices and FAQs live in `app/content.ts`. Layout is in `app/page.tsx` and styles in `app/globals.css`.
 
-The email address, phone number, physical address, final company profile, confirmed service list, and any additional regulatory wording should be reviewed and added by Alpha before launch. The current copy intentionally avoids claiming services or approvals beyond the project brief.
+- Phone: +234 913 175 6100 · WhatsApp: +234 915 603 6609 · Email: info@assl.com.ng
+- Office addresses are taken from alphahelicopters.ng (Sango Ota, Abuja, Port Harcourt).
+
+## Forms
+The enquiry and pilot-application forms open WhatsApp with the message prefilled, so no backend is needed. Replace with a secure backend before collecting applicant data at scale.
 
 ## Run locally
 1. Install Node.js (LTS) from https://nodejs.org/
@@ -30,6 +34,3 @@ The email address, phone number, physical address, final company profile, confir
 4. Vercel should detect Next.js automatically.
 
 No environment variables are needed for this front-end preview.
-
-## Update (full company site)
-The site now covers ASSL services, sectors, process, leadership, engagements, the Alpha Helicopters group, training and contact. Both forms open WhatsApp (+234 915 603 6609) with the message prefilled, so no backend is needed. Replace with a secure backend before collecting applicant data at scale.
