@@ -216,7 +216,65 @@ export default function Home() {
     Visit cipherconsult.com.ng <ArrowUpRight size={16}/>
   </a>
 </article>
+  
+<article className="partner-card">
+  <div className="partner-logo">
+    <Image
+      src="/partner-icare-family-vision.webp"
+      alt="iCare Family Vision"
+      width={200}
+      height={200}
+    />
+  </div>
 
+  <h3>iCare Family Vision</h3>
+
+  <p>
+    A family-focused eye-care provider offering comprehensive
+    eye examinations and vision-care services.
+  </p>
+
+  <a
+    className="inline-link light-link"
+    href="https://icarefamilyvision.org/"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Visit iCare Family Vision <ArrowUpRight size={16}/>
+  </a>
+</article>
+
+<article className="partner-card">
+  <div className="partner-logo">
+    <Image
+      src="/partner-nini-communications.webp"
+      alt="NINI Communications Nigeria Limited"
+      width={575}
+      height={514}
+    />
+  </div>
+
+  <h3>NINI Communications Nigeria Limited</h3>
+
+  <p>
+    A technology and electronics retail company specialising
+    in brand-new and professionally refurbished computers,
+    mobile phones, drones and accessories.
+  </p>
+
+  <div className="group-list">
+    <li>
+      <Phone size={16}/>
+      +234 703 204 4564
+    </li>
+    <li>
+      <MapPin size={16}/>
+      No. 4, Suite 20, Oremeji Street, Computer Village,
+      Ikeja, Lagos.
+    </li>
+  </div>
+</article>
+        
       </div>
     </section>
 
