@@ -290,6 +290,26 @@ export default function Home() {
     </li>
   </div>
 </article>
+
+<article className="partner-card">
+  <div className="partner-logo">
+    <Image
+      src="/partner-out3rspace.webp"
+      alt="Out3rSpace"
+      width={600}
+      height={593}
+    />
+  </div>
+
+  <h3>Out3rSpace</h3>
+
+  <p>
+    A multi-disciplinary enterprise working across AI and DevOps
+    intelligence, commercial music strategy and executive talent
+    representation. It launches high-growth ideas and connects vetted,
+    all-round talent with global organisations.
+  </p>
+</article>
         
       </div>
     </section>
